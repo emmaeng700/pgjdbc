@@ -248,7 +248,7 @@ versions where possible, not just against the PostgreSQL you use yourself.
 You also need to test your changes with older JDKs. PgJDBC must support JDK8
 ("Java 1.8") and newer.
 
-You can get old JDK versions from the [Oracle Java Archive](http://www.oracle.com/technetwork/java/archive-139210.html).
+You can get old JDK versions from the [Oracle Java Archive](https://www.oracle.com/technetwork/java/archive-139210.html).
 
 If you have Docker, you can use `docker compose` to launch test database (see [docker](docker)):
 
